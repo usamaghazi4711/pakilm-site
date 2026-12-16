@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pakilm.qawexsolutions.com/sitemap.xml

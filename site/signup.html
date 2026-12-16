@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join early access | PakIlm</title>
+<meta name="description" content="Join PakIlm early access as a student, teacher or academy.">
+<meta property="og:title" content="Join early access | PakIlm">
+<meta property="og:description" content="Join PakIlm early access as a student, teacher or academy.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://pakilm.qawexsolutions.com/signup.html">
+<meta property="og:url" content="https://pakilm.qawexsolutions.com/signup.html">
+<meta property="og:site_name" content="PakIlm">
+<meta name="theme-color" content="#0b6e3f">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/lexend-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="PakIlm home"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="15" cy="17" r="12" fill="none" stroke="currentColor" stroke-width="2.6"/><circle cx="15" cy="17" r="6.5" fill="currentColor"/><path d="M9.5 17.5l5 5L30 4" fill="none" stroke="#d8343d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="brand-name">PakIlm</span><span class="brand-urdu" lang="ur">پاک علم</span></a>
+    <p class="small muted" style="margin:0 0 0 auto">Already joined? <a href="login.html">Log in</a></p>
+  </div>
+</header>
+<main id="main" class="auth">
+  <div class="auth-form"><div>
+<h1>Join PakIlm early access</h1>
+<p class="muted">Free to join. We will contact you on WhatsApp when your access is ready.</p>
+<form id="signup-form" data-wa="New PakIlm early access request" style="margin-top:24px" novalidate>
+  <fieldset class="roles">
+    <legend>I am joining as</legend>
+    <label class="role"><input type="radio" name="role" value="student" data-label="Joining as" checked><span>Student<small>Class 9 to 12 or tests</small></span></label>
+    <label class="role"><input type="radio" name="role" value="teacher" data-label="Joining as"><span>Teacher<small>Tutor or lecturer</small></span></label>
+    <label class="role"><input type="radio" name="role" value="academy" data-label="Joining as"><span>Academy<small>Or school</small></span></label>
+  </fieldset>
+  <div class="field"><label for="s-name">Full name</label><input id="s-name" data-label="Name" autocomplete="name" required></div>
+  <div class="field-row">
+    <div class="field"><label for="s-phone">WhatsApp number</label><input id="s-phone" data-label="Phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="03XX XXXXXXX" required></div>
+    <div class="field"><label for="s-city">City</label><input id="s-city" data-label="City" autocomplete="address-level2"></div>
+  </div>
+  <div class="cond" data-role="student">
+    <div class="field-row">
+      <div class="field"><label for="s-class">Class</label>
+        <select id="s-class" data-label="Class">
+          <option>Class 9</option><option>Class 10</option><option>FSc or ICS Part 1</option><option>FSc or ICS Part 2</option>
+          <option>O Level</option><option>A Level</option><option>Entry test preparation</option><option>Other</option>
+        </select></div>
+      <div class="field"><label for="s-board">Board</label>
+        <select id="s-board" data-label="Board">
+          <option>Federal Board</option><option>Punjab board</option><option>Sindh board</option><option>KP board</option>
+          <option>Balochistan Board</option><option>AJK Board</option><option>Cambridge</option><option>Not sure</option>
+        </select></div>
+    </div>
+  </div>
+  <div class="cond" data-role="teacher" hidden>
+    <div class="field"><label for="s-subjects">Subjects you teach</label><input id="s-subjects" data-label="Subjects" placeholder="For example: FSc Chemistry, MDCAT Biology"></div>
+    <div class="field"><label for="s-count">Students you teach now</label>
+      <select id="s-count" data-label="Students now"><option>Fewer than 25</option><option>25 to 100</option><option>100 to 300</option><option>More than 300</option></select></div>
+  </div>
+  <div class="cond" data-role="academy" hidden>
+    <div class="field"><label for="s-academy">Academy or school name</label><input id="s-academy" data-label="Academy"></div>
+    <div class="field"><label for="s-teachers">Number of teachers</label>
+      <select id="s-teachers" data-label="Teachers"><option>1 to 5</option><option>6 to 10</option><option>11 to 30</option><option>More than 30</option></select></div>
+  </div>
+  <div class="field"><label for="signup-course">Course you want <span class="hint">(optional)</span></label><input id="signup-course" data-label="Interested in"></div>
+  <button class="btn btn-block" type="submit">Join early access</button>
+  <div class="form-msg" aria-live="polite" hidden></div>
+</form>
+</div></div>
+  <div class="auth-side ruled">
+    <p class="urdu" lang="ur">علم سب کے لیے</p>
+    <p>Early access is free. Students, teachers and academies can all join.</p>
+  </div>
+</main>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
