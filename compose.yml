@@ -9,7 +9,19 @@ services:
       - no-new-privileges:true
     labels:
       - traefik.enable=true
-      - traefik.http.routers.pakilm.rule=Host(`pakilm.qawexsolutions.com`)
+      # Main address
+      - traefik.http.routers.pakilm.rule=Host(`pakilm.com`)
       - traefik.http.routers.pakilm.entrypoints=websecure
       - traefik.http.routers.pakilm.tls.certresolver=letsencrypt
+      - traefik.http.routers.pakilm.service=pakilm
+      # www.pakilm.com, redirected to pakilm.com by nginx
+      - traefik.http.routers.pakilm-www.rule=Host(`www.pakilm.com`)
+      - traefik.http.routers.pakilm-www.entrypoints=websecure
+      - traefik.http.routers.pakilm-www.tls.certresolver=letsencrypt
+      - traefik.http.routers.pakilm-www.service=pakilm
+      # Old address, redirected to pakilm.com by nginx
+      - traefik.http.routers.pakilm-old.rule=Host(`pakilm.qawexsolutions.com`)
+      - traefik.http.routers.pakilm-old.entrypoints=websecure
+      - traefik.http.routers.pakilm-old.tls.certresolver=letsencrypt
+      - traefik.http.routers.pakilm-old.service=pakilm
       - traefik.http.services.pakilm.loadbalancer.server.port=80
